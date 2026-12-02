@@ -200,7 +200,7 @@ export const DAFTAR_TESTIMONI: readonly Testimoni[] = [
   {
     "id": "mohammad-hanif-baihaqi",
     "nama": "Mohammad Hanif Baihaqi",
-    "asalSekolah": "MAN 1 Bliter",
+    "asalSekolah": "MAN 1 Blitar",
     "peran": "Student Ambassador",
     "isi": null,
     "foto": "/image/landing/casa/mohammad-hanif-baihaqi.webp"
@@ -340,9 +340,9 @@ export interface VideoLanding {
 }
 
 export const VIDEO_LANDING: VideoLanding = {
-  // Di Figma judulnya ditulis kapital semua.
-  judul: "TRAILER BKUI 2026",
-  url: null,
+  // Materi sponsor dari tim, diperbarui 2 Desember 2026.
+  judul: "A Word From Our Sponsors",
+  url: "https://drive.google.com/file/d/1kdI6OU40mfCPt0gif81rYN5owN-aJpys/preview",
 };
 
 /**

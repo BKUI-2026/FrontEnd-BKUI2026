@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 
 import { Footer } from "@/components/layout/Footer";
 import { MinCanButton } from "@/components/layout/MinCanButton";
+import { PopupTiket } from "@/components/layout/PopupTiket";
 import { Navbar } from "@/components/layout/Navbar";
 import { SakuraBerjatuhan } from "@/components/ui/SakuraBerjatuhan";
 import { AuthProvider } from "@/lib/auth-state";
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <AuthProvider>
           <SakuraBerjatuhan />
           <Navbar />
+          <PopupTiket />
           {children}
           <Footer />
           <MinCanButton />

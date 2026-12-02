@@ -2,7 +2,7 @@
 
 > Update file ini tiap kali status integrasi sebuah fitur berubah. Nilai status: `Belum Dikerjakan` / `Masih Dummy Data` / `Terhubung ke API`.
 
-Terakhir diperbarui: 2026-11-18
+Terakhir diperbarui: 2026-12-02
 
 ## Iteration 2 — revisi landing
 
@@ -273,3 +273,11 @@ Cek lain: `npm run typecheck`, `npm run lint`, `npm run build`.
   lebar HP kecil 320px, HP 390px, dan tablet 768px (FE-0023).
 
 _Terakhir diubah: 2026-09-20 (FE-0027)_
+
+## Update 2 Desember 2026
+
+- Asal CASA Mohammad Hanif Baihaqi diperbaiki menjadi MAN 1 Blitar.
+- Bagian trailer menjadi A Word From Our Sponsors dengan pemutar preview Google Drive untuk video sponsor yang diberikan tim; tautan Drive tersedia jika embed tidak tampil. Materi harus dapat diakses publik dari Google Drive.
+- Popup tiket muncul sekali per sesi tab, memakai CTA Yesplis yang sudah ada, dan bisa ditutup lewat tombol atau Escape.
+- Copy pengambilan merchandise sudah sesuai revisi Puncak Acara BKUI 2026.
+- Background merchandise menunggu aset/frame desain baru. Permintaan Reels sebelumnya digantikan video sponsor pada slot yang sama; tidak menambahkan slot video lain.
