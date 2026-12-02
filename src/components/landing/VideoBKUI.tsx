@@ -19,20 +19,20 @@ export function VideoBKUI() {
         <Muncul jeda={120} className="w-full max-w-[996px] rounded-xl border-[10px] border-bkui-kuning-bingkai shadow-[0_6px_18px_rgba(0,0,0,0.18)] sm:border-[14px]">
           <div className="aspect-video w-full overflow-hidden rounded-sm bg-bkui-krem-kartu">
             {VIDEO_LANDING.url ? (
-              <iframe
+              <video
                 src={VIDEO_LANDING.url}
-                title={VIDEO_LANDING.judul}
-                loading="lazy"
-                allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-                allowFullScreen
-                className="h-full w-full"
+                aria-label={VIDEO_LANDING.judul}
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                preload="metadata"
+                className="h-full w-full object-contain"
               />
             ) : <p className="flex h-full items-center justify-center font-display text-3xl">Coming Soon</p>}
           </div>
         </Muncul>
-        <a href="https://drive.google.com/file/d/1kdI6OU40mfCPt0gif81rYN5owN-aJpys/view" target="_blank" rel="noopener noreferrer" className="relative z-10 rounded-full bg-bkui-krem-kartu px-5 py-3 text-center font-ui text-sm font-semibold text-bkui-teks underline">
-          Video tidak tampil? Tonton di Google Drive
-        </a>
       </div>
     </SectionLangit>
   );

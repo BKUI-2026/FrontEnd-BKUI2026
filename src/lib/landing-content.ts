@@ -342,7 +342,7 @@ export interface VideoLanding {
 export const VIDEO_LANDING: VideoLanding = {
   // Materi sponsor dari tim, diperbarui 2 Desember 2026.
   judul: "A Word From Our Sponsors",
-  url: "https://drive.google.com/file/d/1kdI6OU40mfCPt0gif81rYN5owN-aJpys/preview",
+  url: "/video/sponsor-rexona.mp4",
 };
 
 /**

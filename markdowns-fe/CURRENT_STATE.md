@@ -277,7 +277,7 @@ _Terakhir diubah: 2026-09-20 (FE-0027)_
 ## Update 2 Desember 2026
 
 - Asal CASA Mohammad Hanif Baihaqi diperbaiki menjadi MAN 1 Blitar.
-- Bagian trailer menjadi A Word From Our Sponsors dengan pemutar preview Google Drive untuk video sponsor yang diberikan tim; tautan Drive tersedia jika embed tidak tampil. Materi harus dapat diakses publik dari Google Drive.
+- Bagian trailer menjadi A Word From Our Sponsors. Video sponsor dari Drive tim disajikan sebagai MP4 lokal yang dioptimalkan di `public/video/sponsor-rexona.mp4`, memakai autoplay tanpa suara, loop, playsInline, dan kontrol pemutar. Tautan teks di bawah video sudah dihapus.
 - Popup tiket muncul sekali per sesi tab, memakai CTA Yesplis yang sudah ada, dan bisa ditutup lewat tombol atau Escape.
 - Copy pengambilan merchandise sudah sesuai revisi Puncak Acara BKUI 2026.
 - Background merchandise menunggu aset/frame desain baru. Permintaan Reels sebelumnya digantikan video sponsor pada slot yang sama; tidak menambahkan slot video lain.
