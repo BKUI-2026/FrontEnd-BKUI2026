@@ -329,20 +329,24 @@ export const SUBJUDUL_ARAH_PETUALANGAN =
 /**
  * Video Landing Page.
  *
- * AGENTS.md bagian 7: URL video (Teaser → Trailer → After Movie) HARUS bisa
- * diganti dari Admin, bukan hardcode. `url: null` berarti belum ada video —
- * komponennya menampilkan bingkai kosong, bukan menebak URL YouTube.
+ * Materi resmi tim terpusat di sini. Integrasi Admin Content untuk mengganti
+ * daftar video belum terhubung; statusnya dicatat di CURRENT_STATE.md.
  */
 export interface VideoLanding {
-  /** Label yang tampil sebagai judul section. Di Figma: "After Movie". */
+  /** Label yang tampil sebagai judul section. */
   judul: string;
-  url: string | null;
+  videos: { nama: string; url: string }[];
 }
 
 export const VIDEO_LANDING: VideoLanding = {
-  // Materi sponsor dari tim, diperbarui 2 Desember 2026.
+  // Materi sponsor dari Drive tim, diperbarui 8 Desember 2026.
   judul: "A Word From Our Sponsors",
-  url: "/video/sponsor-rexona.mp4",
+  videos: [
+    { nama: "Rexona", url: "/video/sponsor-rexona.mp4" },
+    { nama: "Lightplus", url: "/video/sponsor-lightplus.mp4" },
+    { nama: "Maxim", url: "/video/sponsor-maxim.mp4" },
+    { nama: "OTOKI Ramen", url: "/video/sponsor-otoki.mp4" },
+  ],
 };
 
 /**

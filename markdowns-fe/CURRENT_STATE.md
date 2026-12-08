@@ -281,3 +281,10 @@ _Terakhir diubah: 2026-09-20 (FE-0027)_
 - Popup tiket muncul sekali per sesi tab, memakai CTA Yesplis yang sudah ada, dan bisa ditutup lewat tombol atau Escape.
 - Copy pengambilan merchandise sudah sesuai revisi Puncak Acara BKUI 2026.
 - Background merchandise menunggu aset/frame desain baru. Permintaan Reels sebelumnya digantikan video sponsor pada slot yang sama; tidak menambahkan slot video lain.
+
+## Update 8 Desember 2026
+
+- Background merchandise memakai ilustrasi terbaru Final > Merch Catalog, frame `337:389` pada halaman `198:38`: pohon besar di kiri, gunung, bunga, dan bukit. Vektor inline memakai enam tekstur WebP lokal; pohon mengikuti tepi atas, dekorasi bawah mengikuti dasar katalog agar halaman responsif. Katalog, keranjang, dan status pembayaran tetap mengikuti implementasi yang ada.
+- Video sponsor menjadi playlist Rexona → Lightplus → Maxim → OTOKI Ramen → kembali Rexona. Pemutar tetap autoplay tanpa suara, playsInline, dan memiliki kontrol serta pilihan sponsor. Video portrait Maxim ditampilkan utuh dengan object-contain.
+- Sumber tambahan berasal dari Drive tim: Lightplus `Final Dare to Come Clean.mp4`, Maxim `2026-11-23_mx_order_Biker_2D_15sec_800х1600_ID.mp4`, dan OTOKI `[Otoki] YT Ads - Main Content 2 (Ver.2).mp4`. Ketiganya disajikan sebagai MP4 lokal teroptimasi (sekitar 17 MB total). Konfigurasi masih terpusat di VIDEO_LANDING, belum terhubung Admin Content.
+- Validasi: lint, typecheck, production build; browser Chromium 390/1440 px tanpa overflow atau page error; autoplay semua sponsor, perpindahan pada akhir video, kembali ke Rexona, dan pilihan manual Maxim diperiksa.

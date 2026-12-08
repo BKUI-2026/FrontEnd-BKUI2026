@@ -3,6 +3,7 @@ import { DekorBendera, SectionLangit } from "@/components/landing/SectionLangit"
 import { JudulSticker } from "@/components/ui/JudulSticker";
 import { Muncul } from "@/components/ui/Muncul";
 import { VIDEO_LANDING } from "@/lib/landing-content";
+import { VideoSponsor } from "./VideoSponsor";
 
 /** Video dan judul memakai sumber konten yang sama agar dapat diganti bersama. */
 export function VideoBKUI() {
@@ -16,22 +17,8 @@ export function VideoBKUI() {
             {VIDEO_LANDING.judul}
           </JudulSticker>
         </Muncul>
-        <Muncul jeda={120} className="w-full max-w-[996px] rounded-xl border-[10px] border-bkui-kuning-bingkai shadow-[0_6px_18px_rgba(0,0,0,0.18)] sm:border-[14px]">
-          <div className="aspect-video w-full overflow-hidden rounded-sm bg-bkui-krem-kartu">
-            {VIDEO_LANDING.url ? (
-              <video
-                src={VIDEO_LANDING.url}
-                aria-label={VIDEO_LANDING.judul}
-                autoPlay
-                muted
-                loop
-                playsInline
-                controls
-                preload="metadata"
-                className="h-full w-full object-contain"
-              />
-            ) : <p className="flex h-full items-center justify-center font-display text-3xl">Coming Soon</p>}
-          </div>
+        <Muncul jeda={120} className="w-full max-w-[996px]">
+          <VideoSponsor />
         </Muncul>
       </div>
     </SectionLangit>
